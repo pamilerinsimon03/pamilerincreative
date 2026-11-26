@@ -11,7 +11,7 @@ export function Footer() {
             © {new Date().getFullYear()} Olaniran Pamilerin. All rights reserved.
           </span>
           <Link
-            href="https://pamilerin-portfolio.vercel.app/"
+            href="https://pamilerinportfolio.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 text-xs text-muted-foreground/80 hover:text-primary transition-colors underline-offset-4 hover:underline"
